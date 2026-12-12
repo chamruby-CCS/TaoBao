@@ -1,0 +1,18 @@
+{
+  "name": "淘寶記帳",
+  "short_name": "淘寶記帳",
+  "description": "快速記錄淘寶支出並同步至 Google Sheet，支援按月查看 HKD 總支出。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#ff5500",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
