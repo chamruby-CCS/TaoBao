@@ -1,10 +1,11 @@
-const CACHE_NAME = 'taobao-expense-v7';
+const CACHE_NAME = 'taobao-expense-v8';
 const ASSETS = [
   './',
   './index.html',
   './style.css',
   './app.js',
   './manifest.json',
+  './apple-touch-icon.png',
   './icon.svg'
 ];
 
